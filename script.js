@@ -20,7 +20,7 @@ const every_second = () => {
   for (let i = 0; i < timers.length; i++) {
     let ts = timers[i].dt - tn;
     let tsstr = ts2str(ts);
-    timers_divs[i].innerHTML = `${timers[i].title}: ${tsstr}`;
+    timers_divs[i].textContent = `${timers[i].title}: ${tsstr}`;
   }
   console.log(timers_divs, timers);
 };
